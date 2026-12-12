@@ -2,115 +2,183 @@
 <!DOCTYPE html>
 <html lang="id">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Sulistia Mahroji | Personal Branding</title>
-  <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Website personal branding Sulistia Mahroji">
+    <title>Sulistia Mahroji | Personal Branding</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <header>
-    <nav class="navbar">
-      <a href="#home" class="logo">Sulistia.</a>
+    <!-- NAVBAR -->
+    <header class="header">
+        <nav class="navbar">
+            <a href="#home" class="logo">Sulistia<span>.</span></a>
 
-      <button class="menu-toggle" id="menuToggle" aria-label="Buka menu">
-        ☰
-      </button>
+            <button class="menu-toggle" id="menuToggle" aria-label="Buka menu">
+                ☰
+            </button>
 
-      <ul class="nav-links" id="navLinks">
-        <li><a href="#home">Home</a></li>
-        <li><a href="#about">About</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
-    </nav>
-  </header>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About Me</a></li>
+                <li><a href="#journey">My Journey</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
 
-  <main>
+    <!-- HOME: FOTO 1 -->
     <section class="hero" id="home">
-      <div class="hero-text">
-        <p class="small-title">WELCOME TO MY PERSONAL WEBSITE</p>
-        <h1>Growing with <span>Purpose.</span></h1>
-        <h2>Belajar, Bertumbuh, dan Membangun.</h2>
+        <div class="hero-content">
+            <p class="subtitle">WELCOME TO MY PERSONAL WEBSITE</p>
+
+            <h1>
+                Growing with <br>
+                <span>Purpose.</span>
+            </h1>
+
+            <h2>Belajar, Bertumbuh, dan Membangun.</h2>
+
+            <p class="description">
+                Halo, saya Sulistia Mahroji. Saya merupakan mahasiswa
+                Program Studi Kewirausahaan yang memiliki semangat
+                untuk terus belajar, mengembangkan diri, dan
+                membangun masa depan.
+            </p>
+
+            <a href="#about" class="button">Kenali Saya</a>
+        </div>
+
+        <div class="hero-photo">
+            <img src="foto1.jpg" alt="Foto Sulistia Mahroji">
+        </div>
+    </section>
+
+    <!-- ABOUT: FOTO 2 -->
+    <section class="about section" id="about">
+        <div class="about-photo">
+            <img src="foto2.jpg" alt="Foto Sulistia Mahroji">
+        </div>
+
+        <div class="about-content">
+            <p class="subtitle">ABOUT ME</p>
+
+            <h2>Tentang <span>Saya</span></h2>
+
+            <p>
+                Perkenalkan, nama saya Sulistia Mahroji. Saya adalah
+                seorang mahasiswa Program Studi Kewirausahaan yang
+                tertarik pada dunia bisnis, kreativitas, dan
+                pengembangan diri.
+            </p>
+
+            <p>
+                Saya percaya bahwa setiap pengalaman merupakan
+                kesempatan untuk belajar. Melalui proses yang
+                dijalani, saya ingin terus mengembangkan kemampuan,
+                memperluas wawasan, dan membangun potensi diri.
+            </p>
+
+            <p>
+                Bagi saya, kesuksesan tidak harus dimulai dari
+                langkah besar. Hal terpenting adalah berani memulai,
+                konsisten, dan tidak berhenti belajar.
+            </p>
+
+            <div class="quote">
+                "Start Small, Dream Big."
+            </div>
+        </div>
+    </section>
+
+    <!-- MY JOURNEY -->
+    <section class="journey section" id="journey">
+        <div class="section-heading">
+            <p class="subtitle">MY PERSONAL JOURNEY</p>
+            <h2>Belajar dan <span>Bertumbuh</span></h2>
+            <p>
+                Tiga hal yang menjadi bagian dari perjalanan
+                pengembangan diri saya.
+            </p>
+        </div>
+
+        <div class="journey-container">
+            <div class="journey-card">
+                <div class="number">01</div>
+                <h3>Learning</h3>
+                <p>
+                    Terus belajar, menambah pengetahuan, dan
+                    mendapatkan pengalaman baru.
+                </p>
+            </div>
+
+            <div class="journey-card">
+                <div class="number">02</div>
+                <h3>Growing</h3>
+                <p>
+                    Mengembangkan kemampuan dan berusaha menjadi
+                    pribadi yang lebih baik.
+                </p>
+            </div>
+
+            <div class="journey-card">
+                <div class="number">03</div>
+                <h3>Building</h3>
+                <p>
+                    Membangun ide, menciptakan peluang, dan
+                    mewujudkan tujuan secara bertahap.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- PERSONAL MOTIVATION -->
+    <section class="motivation">
+        <p class="subtitle">MY MOTTO</p>
+        <h2>Start Small, <span>Dream Big.</span></h2>
         <p>
-          Halo, saya Sulistia Mahroji. Saya seorang mahasiswa
-          Kewirausahaan yang memiliki semangat untuk terus belajar,
-          mengembangkan diri, dan membangun masa depan.
+            Setiap perjalanan besar selalu dimulai dari satu langkah kecil.
         </p>
-        <a href="#about" class="btn">Kenali Saya</a>
-      </div>
-
-      <div class="hero-image">
-        <img src="foto1.jpg" alt="Foto Sulistia Mahroji">
-      </div>
     </section>
 
-    <section class="about" id="about">
-      <div class="about-image">
-        <img src="foto2.jpg" alt="Foto kedua Sulistia Mahroji">
-      </div>
+    <!-- CONTACT -->
+    <section class="contact section" id="contact">
+        <p class="subtitle">LET'S CONNECT</p>
+        <h2>Terhubung dengan <span>Saya</span></h2>
 
-      <div class="about-text">
-        <p class="small-title">ABOUT ME</p>
-        <h2>Tentang <span>Saya</span></h2>
         <p>
-          Saya adalah mahasiswa Program Studi Kewirausahaan yang
-          tertarik pada dunia bisnis, kreativitas, dan pengembangan diri.
+            Mari saling mengenal dan berbagi inspirasi melalui
+            media sosial.
         </p>
-        <p>
-          Bagi saya, setiap proses merupakan kesempatan untuk belajar.
-          Saya percaya bahwa langkah kecil yang dilakukan dengan
-          konsisten dapat membawa kita menuju impian yang lebih besar.
+
+        <div class="social-links">
+            <a href="https://www.instagram.com/sulistiamahroji0?hvrq=MXd2MDhnbTV0Z2oyZA=="
+               target="_blank" rel="noopener noreferrer">
+                Instagram
+            </a>
+
+            <a href="https://vm.tiktok.com/ZS95Kg73Pp9WP-c5PmU/"
+               target="_blank" rel="noopener noreferrer">
+                TikTok
+            </a>
+
+            <a href="https://www.facebook.com/profile.php?id=61550286843406&mibextid=rS40aB7S9Ucbxw6v"
+               target="_blank" rel="noopener noreferrer">
+                Facebook
+            </a>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <h3>Sulistia Mahroji</h3>
+        <p>Growing with Purpose — Belajar, Bertumbuh, dan Membangun.</p>
+        <p class="copyright">
+            © <span id="year"></span> Sulistia Mahroji. All Rights Reserved.
         </p>
-        <div class="quote">
-          "Start Small, Dream Big."
-        </div>
-      </div>
-    </section>
+    </footer>
 
-    <section class="values">
-      <p class="small-title">MY PERSONAL BRAND</p>
-      <h2>Hal yang Saya <span>Percayai</span></h2>
-
-      <div class="value-list">
-        <div class="value-card">
-          <h3>01. Learning</h3>
-          <p>Terus belajar dan terbuka terhadap pengalaman baru.</p>
-        </div>
-
-        <div class="value-card">
-          <h3>02. Growing</h3>
-          <p>Berusaha menjadi pribadi yang lebih baik setiap hari.</p>
-        </div>
-
-        <div class="value-card">
-          <h3>03. Building</h3>
-          <p>Membangun ide dan mewujudkan tujuan secara bertahap.</p>
-        </div>
-      </div>
-    </section>
-
-    <section class="contact" id="contact">
-      <p class="small-title">LET'S CONNECT</p>
-      <h2>Terhubung dengan <span>Saya</span></h2>
-      <p>
-        Mari saling mengenal dan berbagi inspirasi melalui media sosial.
-      </p>
-
-      <div class="social-links">
-        <a href="https://www.instagram.com/sulistiamahroji0?hvrq=MXd2MDhnbTV0Z2oyZA==" target="_blank" rel="noopener noreferrer">Instagram</a>
-
-        <a href="https://vm.tiktok.com/ZS95Kg73Pp9WP-c5PmU/" target="_blank" rel="noopener noreferrer">TikTok</a>
-
-        <a href="https://www.facebook.com/profile.php?id=61550286843406&mibextid=rS40aB7S9Ucbxw6v" target="_blank" rel="noopener noreferrer">Facebook</a>
-      </div>
-    </section>
-  </main>
-
-  <footer>
-    <p>© <span id="year"></span> Sulistia Mahroji. All Rights Reserved.</p>
-    <p>Start Small, Dream Big.</p>
-  </footer>
-
-  <script src="script.js"></script>
+    <script src="script.js"></script>
 </body>
 </html>
